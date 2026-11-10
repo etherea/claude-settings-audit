@@ -6,7 +6,7 @@ A local Python tool that finds possible secrets in Claude Code settings and lets
 
 ## Why this exists
 
-When you permanently approve a command in Claude Code, the saved permission rule can contain the command's literal passwords, tokens, or connection strings. If that settings file is later shared or committed, those credentials can be exposed.
+When you permanently approve a command in Claude Code, the saved permission rule can contain the command's literal passwords, tokens, or connection strings. If that settings file is later shared or committed, those credentials can be exposed (aka the Gotcha Effect).
 
 This tool was inspired by [Apiiro's November 2026 research](https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again) and the [original Claude Code issue](https://github.com/anthropics/claude-code/issues/5544). It is an independent project and is not affiliated with Anthropic or Apiiro.
 
